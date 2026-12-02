@@ -1,0 +1,18 @@
+{
+  "name": "av",
+  "version": "1.0.0",
+  "title": "مكتبة av للغة APL",
+  "description": "فيديو وصوت FFmpeg. كلمات عربية للغة APL تلف حزمة av.",
+  "entry": "av_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "av"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "av"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-av"
+}
